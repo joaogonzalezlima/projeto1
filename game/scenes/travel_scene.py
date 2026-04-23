@@ -9,7 +9,7 @@ SPEED_CLOUD = 28
 WORLDS_DEF = [
     {
         "key":      "home",
-        "scene":    "game_world",  # cena real do mundo home
+        "scene":    "game_world",
         "name_key": "world_home",
         "desc_key": "world_home_desc",
         "color":    (50, 110, 60),
@@ -18,12 +18,21 @@ WORLDS_DEF = [
     },
     {
         "key":      "city2",
-        "scene":    "city2",       # cena real do mundo city2
+        "scene":    "city2",
         "name_key": "world_city2",
         "desc_key": "world_city2_desc",
         "color":    (60, 30, 120),
         "roof":     (40, 15, 90),
         "icon_c":   (160, 80, 255),
+    },
+    {
+        "key":      "arena",
+        "scene":    "arena",
+        "name_key": "world_arena",
+        "desc_key": "world_arena_desc",
+        "color":    (120, 40, 20),
+        "roof":     (80, 20, 8),
+        "icon_c":   (255, 120, 40),
     },
 ]
 
@@ -77,7 +86,10 @@ class TravelScene(BaseScene):
             if event.key == pygame.K_ESCAPE:
                 # Volta para o mundo atual do jogador
                 current = self.player.current_world
-                self.switch_to("game_world" if current == "home" else current)
+                if current == "home":
+                    self.switch_to("game_world")
+                else:
+                    self.switch_to(current)
             elif event.key in (pygame.K_LEFT, pygame.K_a):
                 self._sel = max(0, self._sel - 1)
             elif event.key in (pygame.K_RIGHT, pygame.K_d):
@@ -210,8 +222,9 @@ class TravelScene(BaseScene):
     def _draw_selection_panel(self, screen):
         t = self._anim
 
-        # Fundo semitransparente
-        panel_w, panel_h = 900, 360
+        # Fundo semitransparente (ajustado para ate 3 mundos)
+        panel_w = min(1200, 280 * len(self._worlds) + 60)
+        panel_h = 360
         px = (SCREEN_WIDTH  - panel_w) // 2
         py = (SCREEN_HEIGHT - panel_h) // 2 - 20
 

@@ -17,9 +17,10 @@ class VideoEditing:
 
     SEQ_PER_VIDEO = 5    # sequencias para completar 1 video
 
-    def __init__(self, day, loc):
+    def __init__(self, day, loc, title_key="work_start"):
         self.loc       = loc
         self.day       = day
+        self._title_key = title_key
         self.seq_len   = min(3 + day // 2, 7)   # dificuldade aumenta
         self.sequences_done = 0
         self._font     = None
@@ -102,7 +103,7 @@ class VideoEditing:
                          (px+shake_x, py+shake_y, pw, ph), 2, border_radius=14)
 
         # Titulo
-        title = self._font.render(self.loc.get("work_start"), True, WHITE)
+        title = self._font.render(self.loc.get(self._title_key), True, WHITE)
         screen.blit(title, (px + pw//2 - title.get_width()//2 + shake_x,
                             py + 18 + shake_y))
 

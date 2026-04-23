@@ -135,6 +135,13 @@ STRINGS = {
         "world_home_desc":     "Cidade onde tudo comecou. Trabalhe, descanse e cresça.",
         "world_city2":         "Cidade dos Criadores",
         "world_city2_desc":    "Cidade futurista dos influencers. Studio, Agencia e Eventos.",
+        "world_arena":         "Arena dos Campeoes",
+        "world_arena_desc":    "Estadio mundial de eSports. Compita ao vivo e ganhe seguidores!",
+
+        # Arena
+        "arena_title":         "Arena dos Campeoes",
+        "arena_compete":       "[E] Competir — +500 seguidores",
+        "arena_playing":       "Jogando campeonato... Pressione as teclas na ordem!",
 
         # Cenas da Cidade 2
         "studio_prompt":     "Pressione E para gravar",
@@ -339,6 +346,13 @@ STRINGS = {
         "world_home_desc":     "The city where it all started. Work, rest and grow.",
         "world_city2":         "Creator City",
         "world_city2_desc":    "Futuristic influencer city. Studio, Agency and Events.",
+        "world_arena":         "Champions Arena",
+        "world_arena_desc":    "World eSports stadium. Compete live and gain followers!",
+
+        # Arena
+        "arena_title":         "Champions Arena",
+        "arena_compete":       "[E] Compete — +500 followers",
+        "arena_playing":       "Playing championship... Press the keys in order!",
 
         # City 2 scenes
         "studio_prompt":     "Press E to record",
@@ -521,6 +535,13 @@ STRINGS = {
         "world_home_desc":     "La ville ou tout a commence. Travaillez et grandissez.",
         "world_city2":         "Cite des Createurs",
         "world_city2_desc":    "Ville futuriste des influenceurs. Studio, Agence et Events.",
+        "world_arena":         "Arena des Champions",
+        "world_arena_desc":    "Stade mondial d'eSports. Competez en direct et gagnez des abonnes!",
+
+        # Arena
+        "arena_title":         "Arena des Champions",
+        "arena_compete":       "[E] Participer — +500 abonnes",
+        "arena_playing":       "Championnat en cours... Appuyez sur les touches dans l'ordre!",
 
         # Scenes Cite 2
         "studio_prompt":     "Appuyez sur E pour enregistrer",

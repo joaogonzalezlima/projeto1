@@ -68,6 +68,9 @@ class SceneManager:
         elif name == "event":
             from game.scenes.event_scene import EventScene
             self._scene = EventScene(self)
+        elif name == "arena":
+            from game.scenes.arena_scene import ArenaScene
+            self._scene = ArenaScene(self)
         else:
             raise ValueError(f"Cena desconhecida: {name}")
 
