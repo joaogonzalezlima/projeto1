@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "C:\Users\Desktop\Desktop\Projetos - João\main.py", line 89, in run
+    self._scene.draw(self.screen)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\Desktop\Desktop\Projetos - João\game\scenes\plaza_scene.py", line 182, in draw
+    self.dialog.draw(screen)
+    ~~~~~~~~~~~~~~~~^^^^^^^^
+  File "C:\Users\Desktop\Desktop\Projetos - João\game\ui\dialog.py", line 42, in draw
+    bg.fill((0, 0, 0, int(180 * alpha)))
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: invalid color argument
